@@ -1,0 +1,25 @@
+name: release
+
+# Переносит подвижный тег v1 на текущий main. Запускается вручную.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./
+      - run: stapel --version
+
+  tag:
+    needs: install
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          git tag -f v1
+          git push -f origin v1

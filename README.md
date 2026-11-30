@@ -28,4 +28,5 @@ jobs:
 ## Версии
 
 Workflow ссылаются на подвижный тег `v1`. После изменения action тег
-переносится на новый коммит `main`.
+переносит на текущий `main` ручной запуск workflow `release`
+(Actions → release → Run workflow).
