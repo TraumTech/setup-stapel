@@ -1,11 +1,11 @@
 name: Setup Stapel CLI
-description: Ставит CLI платформы Stapel (команда stapel) и добавляет его в PATH
+description: Installs the Stapel platform CLI (the stapel command) and adds it to PATH
 branding:
   icon: layers
   color: gray-dark
 inputs:
   api-url:
-    description: Адрес API платформы, с которого берётся установщик
+    description: Platform API address the installer is fetched from
     default: https://api.stapel.sh
 runs:
   using: composite
